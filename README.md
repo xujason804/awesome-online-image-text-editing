@@ -17,7 +17,7 @@ A curated list of tools for editing, reading, matching, and redacting text that 
 
 - [Photopea](https://www.photopea.com/) — Use it when the wording is still a live layer, or when you want to repaint the pixels around a line yourself.
 - [Canva](https://www.canva.com/) — Use Grab Text when you want image lettering turned into a text box and restyled from Canva's font library. That feature is part of Canva Pro.
-- [TypeWeld](https://typeweld.com/) — Edit text directly in an image, keeping the original font and color.
+- [TypeWeld](https://typeweld.com/) — Edit text online directly in an image, keeping the original font and color.
 - [Adobe Express](https://www.adobe.com/express/) — Use it to place or restyle type in a browser layout. It fits a new design better than a line that is already flattened into a photograph.
 - [Cleanup.pictures](https://cleanup.pictures/) — Brush over a line you want gone and fill that spot from the surrounding picture.
 - [Clipdrop Cleanup](https://clipdrop.co/cleanup) — Paint out a word, a mark, or a small object when the goal is removal rather than a rewrite.

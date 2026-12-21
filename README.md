@@ -49,6 +49,7 @@ A curated list of tools for editing, reading, matching, and redacting text that 
 - [Tesseract documentation](https://tesseract-ocr.github.io/tessdoc/) — Install Tesseract and read an image from the command line.
 - [Photopea Learn](https://www.photopea.com/learn) — Short lessons for selecting and retyping text that is still a layer in the browser editor.
 - [OpenCV inpainting tutorial](https://docs.opencv.org/4.x/df/d3d/tutorial_py_inpainting.html) — Reconstruct a masked area in Python, the usual first step when lettering has to be erased before anything new is drawn.
+- [Seedream layer extraction with styled OCR](https://github.com/AceDataCloud/SeedreamMCP#features) — Use this guide when a flattened image needs its text and positioned layers recovered for editing through a paid API.
 
 ## Related awesome lists
 
